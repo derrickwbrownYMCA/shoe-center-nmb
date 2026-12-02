@@ -35,6 +35,9 @@
   {%- render 'product-card-styles' -%}
 {%- endunless -%}
 
+{%- if collection.handle == 'dance' and collection.all_products_count == 0 -%}
+  {% render 'dance-landing' %}
+{%- else -%}
 {%- paginate collection.products by products_per_page -%}
 
 <div class="main-collection{% if is_on_running_collection %} on-running-collection{% endif %}">
@@ -386,6 +389,7 @@
 </div><!-- /.main-collection -->
 
 {%- endpaginate -%}
+{%- endif -%}
 
 <style>
   .collection-facets {
