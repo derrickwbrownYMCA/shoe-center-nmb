@@ -1,4 +1,10 @@
 {% comment %} templates/404.liquid — Not Found page {% endcomment %}
+{% comment %} Shopify doesn't expose the missing URL as request.path on this template. Interim bridge until a native /dance redirect is installed. {% endcomment %}
+<script>
+  if (location.pathname === '/dance' || location.pathname === '/dance/') {
+    location.replace('/collections/dance' + location.search + location.hash);
+  }
+</script>
 <main id="MainContent" class="not-found section-padding" role="main" tabindex="-1">
   <div class="container not-found__inner">
     <p class="not-found__eyebrow">404</p>

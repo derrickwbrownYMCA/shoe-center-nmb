@@ -1,0 +1,21 @@
+<section class="dance-landing container" aria-labelledby="dance-title">
+  <div class="dance-landing__copy">
+    <h1 id="dance-title">Carolina shag shoes</h1>
+    <p>Getting ready for a night on the dance floor? We’re updating our dance shoe inventory here in North Myrtle Beach.</p>
+    <p>Until the styles are listed online, call Shoe Center to ask about your size or plan a fitting.</p>
+    <div class="dance-landing__links">
+      <a class="btn" href="tel:+18432726515">Call (843) 272-6515</a>
+      <a href="/pages/contact">Store hours &amp; directions</a>
+    </div>
+  </div>
+  <img class="dance-landing__image" src="{{ 'tile-dance-lifestyle.webp' | asset_url }}" alt="" width="800" height="800">
+</section>
+<style>
+  .dance-landing { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: clamp(2rem, 6vw, 6rem); padding-block: clamp(2rem, 6vw, 5rem); }
+  .dance-landing h1 { font-size: clamp(2.6rem, 6vw, 5rem); line-height: 1.03; margin: 0 0 1.25rem; }
+  .dance-landing p { max-width: 44ch; font-size: 1.1rem; line-height: 1.55; margin: .8rem 0; }
+  .dance-landing__links { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.5rem; margin-top: 1.6rem; }
+  .dance-landing__links a:not(.btn) { text-decoration: underline; text-underline-offset: .2em; }
+  .dance-landing__image { width: 100%; height: auto; aspect-ratio: 1.25; object-fit: cover; }
+  @media (max-width: 720px) { .dance-landing { grid-template-columns: 1fr; } }
+</style>
